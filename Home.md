@@ -4,3 +4,4 @@
 03. RandomNumber 생성 및 Button Text SetUP   
 04. RandomNumber 중복 방지    
 05. Button Click 이벤트 리스너 적용
+06. Button Click 시 버튼 색상 변경 및 GameManager 생성
