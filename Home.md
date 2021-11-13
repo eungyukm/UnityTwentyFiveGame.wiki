@@ -6,4 +6,5 @@
 05. Button Click 이벤트 리스너 적용
 06. Button Click 시 버튼 색상 변경 및 GameManager 생성
 07. 게임 시작 UI, 종료 UI 생성   
-08. Scene전환(게임 초기화)
+08. Scene전환(게임 초기화)   
+09. Android Build
