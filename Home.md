@@ -8,4 +8,6 @@
 07. 게임 시작 UI, 종료 UI 생성   
 08. Scene전환(게임 초기화)   
 09. Android Build  
-10. iOS Build
+10. iOS Build  
+11. Android란?   
+12. PlayStore란?
