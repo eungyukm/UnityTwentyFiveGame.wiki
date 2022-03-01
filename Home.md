@@ -10,5 +10,5 @@
 09. Android Build  
 10. iOS Build  
 11. Android란?   
-12. PlayStore란?    
-13. KeyStore
+12. KeyStore    
+13. PlayStore란?     
