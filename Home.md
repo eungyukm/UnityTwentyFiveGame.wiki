@@ -10,5 +10,6 @@
 09. Android Build  
 10. iOS Build  
 11. Android란?   
-12. KeyStore    
+12. KeyStore   
+13. Android Build Settings     
 13. PlayStore란?     
